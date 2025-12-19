@@ -1,0 +1,17 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="#3b82f6"/>
+  
+  <!-- Mask/Face -->
+  <circle cx="256" cy="256" r="160" fill="white"/>
+  
+  <!-- Eyes -->
+  <ellipse cx="206" cy="230" rx="20" ry="30" fill="#3b82f6"/>
+  <ellipse cx="306" cy="230" rx="20" ry="30" fill="#3b82f6"/>
+  
+  <!-- Question Mark (impostor symbol) -->
+  <path d="M256 280 Q266 280 266 290 L266 295 Q266 305 256 305 Q246 305 246 295 L246 290 Q246 280 256 280 Z" fill="#ef4444"/>
+  <path d="M256 320 Q266 320 266 330 Q266 340 256 340 Q246 340 246 330 Q246 320 256 320 Z" fill="#ef4444"/>
+  <path d="M220 200 Q220 160 256 160 Q292 160 292 200 Q292 220 276 230 L266 238 L266 270" stroke="#ef4444" stroke-width="12" stroke-linecap="round" fill="none"/>
+</svg>
+
